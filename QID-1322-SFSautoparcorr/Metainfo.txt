@@ -23,3 +23,7 @@ Example:
 Description[SFE6]: DAX lag plots at 20 trading days and sample autocorrelations of daily log returns, absolute returns and squared returns at lags 1 through 100.
 Python[SFE6]: SFSautoparcorr.py
 Updated[SFE6]: 2026-12-22
+
+Description[SFE6DAXView]: Two views of absolute DAX log returns 20 trading days apart from January 2018 through 21 December 2026. The right panel enlarges the blue square in the left panel.
+Python[SFE6DAXView]: SFSautoparcorr_zoom.py
+Updated[SFE6DAXView]: 2026-12-22

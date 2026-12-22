@@ -50,3 +50,10 @@ Example:
 <img src="https://raw.githubusercontent.com/QuantLet/SFS/master/QID-1322-SFSautoparcorr/SFSautoparcorr_2-1.png" alt="Image" />
 </div>
 
+## SFE6 · Absolute DAX returns at lag 20
+
+Two views of absolute DAX log returns 20 trading days apart from January 2018 through 21 December 2026. The right panel enlarges the blue square in the left panel.
+
+Run [`SFSautoparcorr_zoom.py`](SFSautoparcorr_zoom.py) with Python 3, NumPy and Matplotlib. The script reads a fixed Yahoo Finance ^GDAXI snapshot or accepts a local date,value CSV as its first argument. Select the transparent PNG below for the vector PDF.
+
+[![Absolute DAX returns at lag 20](SFSautoparcorr_zoom.png)](SFSautoparcorr_zoom.pdf)
