@@ -4,6 +4,20 @@
 </a>
 </div>
 
+## SFE6 · Chapter 14
+
+DAX lag plots at 20 trading days and sample autocorrelations of daily log returns, absolute returns and squared returns at lags 1 through 100.
+
+Run `python SFSautoparcorr.py` with NumPy and Matplotlib. The script reads a [fixed Yahoo Finance ^GDAXI snapshot](https://github.com/achl0902-web/back-testing/blob/1299711f0c0449f0dd10d70bc22285e90e72384e/qld/data/macro/Y_GDAXI.csv) and uses 2,279 adjusted closes from 2 January 2018 through 21 December 2026. For offline use, pass the path to the downloaded CSV as the first argument. Each lag uses the full-sample mean and the same sum of squared deviations. [All 100 lags](DAX_ACFs.csv) are available as a CSV.
+
+[![DAX_lag20](DAX_lag20.png)](DAX_lag20.pdf)
+
+[![DAX_ACFs](DAX_ACFs.png)](DAX_ACFs.pdf)
+
+The figures have transparent backgrounds. Click a figure for its PDF.
+
+
+
 ```
 Name of QuantLet: SFSautoparcorr
 
