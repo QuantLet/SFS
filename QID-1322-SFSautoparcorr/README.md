@@ -4,6 +4,26 @@
 </a>
 </div>
 
+## Reproduce the Keynote graphics for SFE6 Chapter 14
+
+Run [SFE6_slides.py](SFE6_slides.py) from a checkout of this folder with the adjacent Python modules and [QuantLet logo](SFE6_QuantLet.png).
+
+```bash
+python3 SFE6_slides.py --verify
+```
+
+The script computes the plots and writes transparent PDF and PNG files in `SFE6_figures/`. Each PDF is the 900 × 640 point graphic layer, including its labels and footer. Keynote provides separate editable equations, bullets and slide titles. The standalone examples below have their own dimensions.
+
+**Reference PDFs by Keynote navigator number** (the cover is slide 1, hidden slides are skipped)
+
+[3](SFE6_reference/slide_03.pdf) · [4](SFE6_reference/slide_04.pdf) · [6](SFE6_reference/slide_06.pdf)
+
+The code reads the [pinned daily DAX series](https://github.com/achl0902-web/back-testing/blob/1299711f0c0449f0dd10d70bc22285e90e72384e/qld/data/macro/Y_GDAXI.csv). For offline use, save that file here as `GDAXI.csv`.
+
+The verification step compares SHA-256 digests with those of the PDFs embedded in the December 2026 four-market deck, excluding only the PDF creation date. It exits with an error on a difference. The reference files are for visual comparison and are never used as plot inputs.
+
+Tested on macOS with Helvetica Neue, Python 3.13.9, NumPy 2.1.3 and Matplotlib 3.10.6. Different fonts or library versions can change the PDF digest. Omit `--verify` to generate the figures without enforcing identical bytes.
+
 ## SFE6 · Chapter 14
 
 DAX lag plots at 20 trading days and sample autocorrelations of daily log returns, absolute returns and squared returns at lags 1 through 100.
